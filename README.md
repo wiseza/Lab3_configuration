@@ -143,35 +143,25 @@ Last updated time: December 5, 2026 2:28 PM
 ## โครงสร้างโฟลเดอร์
 
 ```
-Lab3\_configuration/
-
-├── .gitignore
-
+Lab3_configuration/
 ├── README.md
-
 ├── AboutMyTeam/
-
+│   ├── team_workflow.png
 │   └── TeamWorkflow.md
-
-└── Project/
-
-&#x20;   └── FizzBuzz/
-
-&#x20;       ├── Buzz.java
-
-&#x20;       ├── Fizz.java
-
-&#x20;       ├── FizzBuzz.java
-
-&#x20;       ├── Main.java
-
-&#x20;       ├── FizzTest.java        (Tester 1)
-
-&#x20;       ├── BuzzTest.java        (Tester 1)
-
-&#x20;       ├── FizzBuzzTest.java    (Tester 1)
-
-&#x20;       └── MainTest.java        (Tester 2)
+├── Project/
+│   └── FizzBuzz/
+│        ├── FizzBuzz.java
+│        ├── FizzBuzzTest.java
+│        ├── Fizz.java
+│        ├── FizzTest.java
+│        ├── Buzz.java
+│        ├── BuzzTest.java
+│        ├── Main.java
+│        └── MainTest.java
+└── TestScreenshot
+    ├── MainTest _and_FizzBuzzTest.png
+    └── fizz_and_buzz_test.png
+    
 
 ```
 

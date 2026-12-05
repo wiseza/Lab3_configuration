@@ -48,15 +48,23 @@ Last updated time: December 5, 2026 2:11 PM
 ## โครงสร้างโฟลเดอร์
 
 ```
-team-repo/
+Lab3_configuration/
 ├── README.md
 ├── AboutMyTeam/
+│   ├── team_workflow.png
 │   └── TeamWorkflow.md
-└── Project/
-    └── src/
-        ├── main/java/FizzBuzz.java
-        └── test/java/FizzBuzzTest.java
-       
+├── Project/
+│   └── FizzBuzz/
+│        ├── FizzBuzz.java
+│        ├── FizzBuzzTest.java
+│        ├── Fizz.java
+│        ├── FizzTest.java
+│        ├── Buzz.java
+│        ├── BuzzTest.java
+│        ├── Main.java
+│        └── MainTest.java
+└── TestScreenshot
+    └── fizz_and_buzz_test.png
 ```
 
 ## **Action Items**

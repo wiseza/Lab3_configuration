@@ -138,7 +138,6 @@ Last updated time: December 5, 2026 2:28 PM
 |3|นางสาวศิริรัตน์ ชัยชนะ|673380060-6|siriratchai-cyber|Tester, Refactorer|[Sirirat\_0606](https://github.com/wiseza/Lab3_configuration/tree/Sirirat_0606)|[sirirat.chai@kkumail.com](mailto:sirirat.chai@kkumail.com)|
 |4|นางสาวปภาวรินทร์ นาเมืองรักษ์|673380275-5|LynxelSins|Tester, Refactorer|[Phapawarin\_2755](https://github.com/wiseza/Lab3_configuration/tree/Phapawarin_2755)|[phapawarin.n@kkumail.com](mailto:phapawarin.n@kkumail.com)|
 
-รายละเอียดการทำงานร่วมกันของทีมอยู่ที่ [AboutMyTeam/TeamWorkflow.md](https://claude.ai/chat/AboutMyTeam/TeamWorkflow.md)
 
 ## โครงสร้างโฟลเดอร์
 

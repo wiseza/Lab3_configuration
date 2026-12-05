@@ -1,1 +1,3 @@
-# Gitignore
+*.class
+out/
+.vscode/

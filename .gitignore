@@ -1,0 +1,7 @@
+# Antigravity / Gemini agent files
+.gemini/
+.antigravity/
+.agent/
+.agents/
+GEMINI.md
+AGENTS.md

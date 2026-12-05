@@ -43,7 +43,7 @@ Last updated time: December 5, 2026 2:11 PM
 
 ## ภาพ Branch และ Workflow
 
-![Team Workflow](AboutMyTeam/team_workflow.svg)
+![Team Workflow](team_workflow.png)
 
 ## โครงสร้างโฟลเดอร์
 

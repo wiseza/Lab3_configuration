@@ -16,8 +16,8 @@ Last updated time: December 5, 2026 2:11 PM
 
 | ลำดับ | ชื่อ-นามสกุล | รหัสนักศึกษา | GitHub Username | บทบาท | ชื่อ Branch |           อีเมล |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | นางสาวณัฐนันทน์ บุษดี	 | 673380037-1 | (username) | Coder, Refactorer | [Natthanan_0371](https://github.com/wiseza/Lab3_configuration/tree/Natthanan_0371) | [natthanan.bo@kkumail.com](mailto:natthanan.bo@kkumail.com) |
-| 2 | นางสาววิภาวี ฤทธิหาญ | 673380514-3   | (username) | Coder, Refactorer | [wiphawi_5143](https://github.com/wiseza/Lab3_configuration/tree/wiphawi_5143) | [wiphawi_ri@kkumail.com](mailto:wiphawi_ri@kkumail.com) |
+| 1 | นางสาวณัฐนันทน์ บุษดี	 | 673380037-1 | Nattha-nan | Coder, Refactorer | [Natthanan_0371](https://github.com/wiseza/Lab3_configuration/tree/Natthanan_0371) | [natthanan.bo@kkumail.com](mailto:natthanan.bo@kkumail.com) |
+| 2 | นางสาววิภาวี ฤทธิหาญ | 673380514-3   | wiseza| Coder, Refactorer | [wiphawi_5143](https://github.com/wiseza/Lab3_configuration/tree/wiphawi_5143) | [wiphawi_ri@kkumail.com](mailto:wiphawi_ri@kkumail.com) |
 | 3 | นางสาวศิริรัตน์ ชัยชนะ | 673380060-6 | siriratchai-cyber | Tester, Refactorer | [Sirirat_0606](https://github.com/wiseza/Lab3_configuration/tree/Sirirat_0606) | [sirirat.chai@kkumail.com](mailto:sirirat.chai@kkumail.com) |
 | 4 | นางสาวปภาวรินทร์ นาเมืองรักษ์ | 673380275-5 | LynxelSins | Tester, Refactorer | [Phapawarin_2755](https://github.com/wiseza/Lab3_configuration/tree/Phapawarin_2755) | [phapawarin.n@kkumail.com](mailto:phapawarin.n@kkumail.com) |
 
